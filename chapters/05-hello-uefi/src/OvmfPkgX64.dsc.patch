@@ -1,0 +1,13 @@
+diff --git a/OvmfPkg/OvmfPkgX64.dsc b/OvmfPkg/OvmfPkgX64.dsc
+index 947b18816e..de199572dc 100644
+--- a/OvmfPkg/OvmfPkgX64.dsc
++++ b/OvmfPkg/OvmfPkgX64.dsc
+@@ -1190,3 +1190,8 @@
+ !if $(TPM2_ENABLE) == TRUE || $(CC_MEASUREMENT_ENABLE) == TRUE
+   MdeModulePkg/Universal/SmbiosMeasurementDxe/SmbiosMeasurementDxe.inf
+ !endif
++
++  #
++  # Chapter 5 sample: Hello, UEFI application
++  #
++  OvmfPkg/Application/HelloWorld/HelloWorld.inf

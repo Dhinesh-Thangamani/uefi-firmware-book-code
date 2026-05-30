@@ -1,0 +1,18 @@
+# Build outputs
+Build/
+*.efi
+*.dll
+*.obj
+*.map
+*.debug
+*.lib
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS noise
+.DS_Store
+Thumbs.db
